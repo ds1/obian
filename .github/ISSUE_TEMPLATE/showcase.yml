@@ -1,0 +1,53 @@
+name: Showcase submission
+description: Submit a site you've built on a Web3 name to be featured in OBIAN.
+title: "[Showcase] "
+labels: ["showcase"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing! We curate sites that render well in OBIAN, look great, and are safe for a general audience.
+  - type: input
+    id: name
+    attributes:
+      label: Name to type
+      description: The full name to enter in OBIAN's URL bar.
+      placeholder: yoursite.eth
+    validations:
+      required: true
+  - type: dropdown
+    id: naming-system
+    attributes:
+      label: Naming system
+      options:
+        - ENS
+        - Unstoppable Domains
+        - Handshake
+        - Freename
+    validations:
+      required: true
+  - type: dropdown
+    id: content-network
+    attributes:
+      label: Content network
+      options:
+        - IPFS
+        - IPNS
+        - Arweave
+        - HTTP
+    validations:
+      required: true
+  - type: input
+    id: one-line
+    attributes:
+      label: One line
+      description: What it is and why it's worth a look.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: How it looks rendered in OBIAN (drag an image in here).
+    validations:
+      required: false

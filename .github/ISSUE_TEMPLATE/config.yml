@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Public roadmap (project board)
+    url: https://github.com/users/ds1/projects/3
+    about: See what's planned and in progress.
+  - name: Download OBIAN
+    url: https://obian.ai
+    about: Get the latest build for Windows and Linux.
